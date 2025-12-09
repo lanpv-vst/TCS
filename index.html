@@ -1,0 +1,3703 @@
+
+
+
+<html>
+      <head>
+            <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"></meta>
+            <title>Tra cứu chứng từ</title>
+            <link href="/css/oracle.css"
+                  rel="stylesheet" media="screen"/>
+            <script src="/scripts/tcs.js" type="text/javascript"></script>
+      </head>
+      <body>
+       
+                        
+            
+            
+            
+            
+        <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+
+
+
+
+
+
+<html>
+
+	
+<head>
+	<link href="/css/style.css" rel="stylesheet" media="screen" />
+	
+	
+	<META HTTP-EQUIV="Expires" CONTENT="0">
+	<META HTTP-EQUIV="Pragma" CONTENT="no-cache">
+	<META HTTP-EQUIV="Cache-Control" CONTENT="no-cache">
+	<META HTTP-EQUIV="Cache-Control" CONTENT="no-store">	
+	<script type="text/javascript">
+		function MenuHelp() {			//121
+			var keyCode = window.event.keyCode;	
+			var control = window.event.ctrlKey;
+			var alt = window.event.altKey;
+			var tipo=event.srcElement.type;
+			
+			if(keyCode == '121') {
+				Help("301");
+			}
+		}
+	</script>
+</head>
+<body class="body">
+<script> 
+		window.history.forward(1); 
+		document.attachEvent("onkeydown", MenuHelp); 
+</script>
+
+
+
+
+<link href="/css/style.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" language="JavaScript1.2" src="/scripts/stm31.js"></script>
+<script type="text/javascript" language="JavaScript1.2" src="/scripts/tcs.js"></script>
+
+
+<script type="text/javascript">
+    function reLog()
+	{
+		if (showConfirm("SYS-0011") == 1){
+			var sFeatures = 'resizable=yes,status=yes,toolbar=no,menubar=no,scrollbars=yes,width=800px,height=600px,top=0,left=0';
+			var newWindow = window.open("/reLog.do?reLog=true","_parent",sFeatures);	
+		}
+	}
+	/**
+	  *  Log ra trang màn hình chính
+	  */
+	function closeApp(){
+		if (confirm("Bạn có thực sự muốn thoát ra khỏi hệ thống?"))
+		{
+			var sFeatures = 'resizable=yes,status=yes,toolbar=no,menubar=no,scrollbars=yes,width=800px,height=600px,top=0,left=0';
+			var newWindow = window.open("/logout.do?reLog=false","_parent",sFeatures);	
+		}
+	}
+	/**
+	  *  Thoát hẳn ra khỏi ứng dụng
+	  */
+	function exitApp(){
+		var sFeatures = 'resizable=yes,status=yes,toolbar=no,menubar=no,scrollbars=yes,width=800px,height=600px,top=0,left=0';
+		var newWindow = window.open("/exit.do?reLog=false","_parent",sFeatures);	
+	}
+	function Help(param) {		
+		var sFeatures = 'resizable=yes,status=yes,toolbar=no,menubar=no,scrollbars=yes,width=800px,height=600px,top=0,left=0';
+		var newWindow = window.open("/common/search/HelpPage.jsp?param="+param,"window2",sFeatures);	
+	}
+</script>
+
+	<table width="770" border="0" align="center" cellpadding="0" cellspacing="0">
+	
+	<tr>
+			<td height="70" background="/images/banner1.jpg">&nbsp;
+			</td>
+	</tr>
+	
+<tr>
+	<td height="26" background="/images/bg_menu.jpg">
+	<script	type="text/javascript">
+	stm_bm(["menu142b",430,"","menu/blank.gif",0,"","",0,0,0,0,50,1,1,1,"","",0],this);
+	stm_bp("p0",[0,4,0,0,0,5,7,7,100,"",-2,"",-2,90,2,1,"#333333","transparent","",3,0,0,"#FFFFFF"]);
+	
+	stm_ai("p0i0",[0," <b>Hệ thống </b>","","",-1,-1,0,"#?function_id=010000","_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,"#FFFFFF",1,"#FFFFFF",1,"","menu/bg1.gif",3,3,0,0,"#FFFFFF","#FFFFFF","#FFFFFF","#000000","10pt Tahoma","10pt Tahoma",0,0]);
+	stm_bpx("p1","p0",[1,4,0,0,0,3,0,7,100,"progid:DXImageTransform.Microsoft.Wipe(GradientSize=1.0,wipeStyle=1,motion=forward,enabled=0,Duration=0.00)",5,"progid:DXImageTransform.Microsoft.Wipe(GradientSize=1.0,wipeStyle=1,motion=reverse,enabled=0,Duration=0.00)",4,50]);
+	stm_aix("p1i0","p0i0",[0,"1. Ra khỏi hệ thống","","",-1,-1,0,"javascript:closeApp()",
+	        "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+	//stm_aix("p1i4","p1i0",[0,"3. Thay đổi mật khẩu             ","","",-1,-1,0,"iChangePass.do?function_id=010300",
+      //      "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p2i0","p1i0",[0,"2. Xử lý ngày làm việc                 ","","",-1,-1,0,"#?function_id=010400",
+	            "_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+  	stm_bpx("p2","p1",[1,2,0,1,0,3,0,0]);  
+  	
+  	stm_aix("p2i2","p1i0",[0,"2.1. Khôi phục ngày làm việc             ","","",-1,-1,0,"javascript:notPrivilege();",
+                "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+  	stm_aix("p1i3","p1i0",[0,"2.2. Theo dõi ngày làm việc ","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+  	
+  	
+  	stm_aix("p1i3","p1i0",[0,"2.3. Quản lý ngày cuối tháng và ngày nghỉ ","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+  
+  	stm_ep();
+  	stm_aix("p1i4","p1i0",[0,"3. Tham số hệ thống             ","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	stm_aix("p1i6","p1i0",[0,"4. Quản trị hệ thống                  ","","",-1,-1,0,"#?function_id=010600",
+                "_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+	stm_bpx("p3","p2",[1,2,0,1,0,3,0,0]);
+	stm_aix("p3i0","p2i0",[0,"4.1. Quản lý người sử dụng             ","","",-1,-1,0,"javascript:notPrivilege();",
+                "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	stm_aix("p3i1","p2i0",[0,"4.2. Quản lý nhóm người sử dụng             ","","",-1,-1,0,"javascript:notPrivilege();",
+                "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	stm_aix("p3i2","p2i0",[0,"4.3. Quản lý phân nhóm NSD             ","","",-1,-1,0,"javascript:notPrivilege();",
+                "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	stm_aix("p3i3","p2i0",[0,"4.4. Quản lý phân quyền chức năng             ","","",-1,-1,0,"javascript:notPrivilege();",
+                "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	stm_aix("p3i4","p2i0",[0,"4.5. Theo dõi truy cập Hệ thống             ","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	
+	
+	stm_aix("p3i5","p2i0",[0,"4.6. Quản lý tiến trình ngầm             ","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	stm_ep();
+	
+	stm_aix("p1i6","p1i0",[0,"5. Chữ ký số                  ","","",-1,-1,0,"#?function_id=010800",
+	                       "_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+	       	stm_bpx("p3","p2",[1,2,0,1,0,3,0,0]);
+	stm_aix("p3i0","p2i0",[0,"5.1. Đăng ký chữ ký số              ","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	stm_aix("p3i1","p2i0",[0,"5.2. Phê duyệt chữ ký số             ","","",-1,-1,0,"javascript:notPrivilege();",
+	            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	stm_ep();	
+	stm_aix("p1i6","p1i0",[0,"6. Tiện ích                  ","","",-1,-1,0,"#?function_id=010900",
+	                       "_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+	stm_bpx("p3","p2",[1,2,0,1,0,3,0,0]);
+	stm_aix("p5i1","p1i0",[0,"6.1 Kiểm tra thông tin bảo mật","","",-1,-1,0,"javascript:notPrivilege();",
+	        "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	stm_ep();
+	stm_aix("p1i5","p1i0",[0,"7. Thoát khỏi hệ thống             ","","",-1,-1,0,"javascript:exitApp()",
+				"_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+
+	
+	stm_ep();
+
+	stm_aix("p0i1","p0i0",[0,"<b>Danh mục</b>","","",-1,-1,0,"#?function_id=020000"]);
+	
+	stm_bpx("p3","p1",[1,4,0,1]);
+	stm_aix("p3i0","p1i0",[0,"1. Danh mục cấp trung ương                 ","","",-1,-1,0,"#?function_id=010400",
+	       	"_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+	stm_bpx("p2","p1",[1,2,0,1,0,3,0,0]);  
+	stm_aix("p3i1","p1i0",[0,"1.1. Danh mục chương                  ","","",-1,-1,0,"getAllMChuongAction.do?function_id=020100",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p3i2","p1i0",[0,"1.2. Danh mục Ngành kinh tế","","",-1,-1,0,"getAllMNganhKTeAction.do?function_id=020200",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p3i3","p1i0",[0,"1.3. Danh mục Nội dung Kinh tế","","",-1,-1,0,"getAllMaNoiDungKTAction.do?function_id=020300",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p3i4","p1i0",[0,"1.4. Danh mục Tài khoản tự nhiên (Tabmis)                  ","","",-1,-1,0,"getAllTaiKhoanAction.do?function_id=020800",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p3i5","p1i0",[0,"1.5. Danh mục Địa bàn hành chính","","",-1,-1,0,"getAllDbanHchinhAction.do?function_id=020600",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p3i7","p1i0",[0,"1.6. Danh mục Cơ quan Kho bạc","","",-1,-1,0,"getAllCQKhoBacAction.do?function_id=020500",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p3i8","p1i0",[0,"1.7. Danh mục Ngân hàng","","",-1,-1,0,"getAllTcsDmNganHangAction.do?function_id=020900",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p3i9","p1i0",[0,"1.8. Danh mục Đơn vị sử dụng ngân sách","","",-1,-1,0,"getallDVSDNS.do?function_id=023100",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);       
+	stm_aix("p3i10","p1i0",[0,"1.9. Danh mục Mã chương trình mục tiêu","","",-1,-1,0,"getAllKHTKAction.do?function_id=023300",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p3i11","p1i0",[0,"1.10. Danh mục Nguyên tệ","","",-1,-1,0,"getAllNguyenTeAction.do?function_id=021100",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p3i13","p1i0",[0,"1.11. Danh mục Loại hình XNK","","",-1,-1,0,"getAllLHXNKAction.do?function_id=023200",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);  
+	stm_aix("p3i14","p1i0",[0,"1.12. Danh mục Loại thuế","","",-1,-1,0,"getAllTcsDmLoaithueAction.do?function_id=021300",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p3i15","p1i0",[0,"1.13. Danh mục Map ràng buộc chứng từ nhập","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	stm_aix("p3i16","p1i0",[0,"1.14. Danh mục loại màn hình nhập","","",-1,-1,0,"getAllTKCTuAction.do?function_id=022400",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p3i17","p1i0",[0,"1.15. Danh mục Map ĐBHC Kho bạc","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	stm_aix("p1i18","p1i0",[0,"1.16. Danh mục mã chỉ tiêu báo cáo            ","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	
+	stm_aix("p3i15","p1i0",[0,"1.17. Danh mục ngân hàng phối hợp thu với KBNN","","",-1,-1,0,"getAllTcsDmNHPHTHU.do?function_id=023800",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p3i15","p1i0",[0,"1.18. Quản lý dự toán hoàn thuế GTGT","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	stm_ep();
+	stm_aix("p3i0","p1i0",[0,"2. Danh mục cấp địa phương                 ","","",-1,-1,0,"#?function_id=010400",
+	           	       	"_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+   	stm_bpx("p2","p1",[1,2,0,1,0,3,0,0]);     
+   	stm_aix("p3i1","p1i0",[0,"2.1. Danh mục Map kết xuất Tabmis - AR","","",-1,-1,0,"getAllMapKetXuatTabmitsAction.do?function_id=022700",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);     
+   	stm_aix("p3i2","p1i0",[0,"2.2. Danh mục Map kết xuất Tabmis - GL","","",-1,-1,0,"getAllMapKetXuatTabmits_GLAction.do?function_id=023000",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+   	stm_aix("p3i3","p1i0",[0,"2.3. Danh mục Map kết xuất KTKB","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+   	stm_aix("p3i4","p1i0",[0,"2.4. Danh mục Cơ quan Quyết định","","",-1,-1,0,"getAllCqqdAction.do?function_id=022000",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+   	stm_aix("p3i5","p1i0",[0,"2.5. Danh mục Loại hình thu","","",-1,-1,0,"getAllLHThuAction.do?function_id=021400",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+   	stm_aix("p3i6","p1i0",[0,"2.6. Danh mục Tỷ lệ phân chia","","",-1,-1,0,"getAllTLPCAction.do?function_id=022300",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+   	stm_aix("p3i7","p1i0",[0,"2.7. Danh mục Phân loại chứng từ kết xuất Cơ quan thu","","",-1,-1,0,"getAllPLoaiCTuAction.do?function_id=022500",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+   	stm_aix("p3i8","p1i0",[0,"2.8. Danh mục NNT                   ","","",-1,-1,0,"getAllDmNguoiNopThueAction.do?function_id=020700",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p3i9","p1i0",[0,"2.9. Danh mục Sổ Thuế","","",-1,-1,0,"getAllDmSoThueAction.do?function_id=021700",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p3i10","p1i0",[0,"2.10. Danh mục Tờ khai","","",-1,-1,0,"getAllDmToKhaiAction.do?function_id=021600",
+        "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p3i11","p1i0",[0,"2.11. Danh mục Tài khoản chi tiết (KTKB)","","",-1,-1,0,"getAllTaiKhoanCTAction.do?function_id=022100",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p3i12","p1i0",[0,"2.12. Danh mục Map tài khoản tự nhiên sang tài khoản chi tiết (Tài khoản 4 kí tự -> tài khoản 12 kí tự)","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	stm_aix("p3i13","p1i0",[0,"2.13. Danh mục Điểm thu","","",-1,-1,0,"getAllDThuAction.do?function_id=021900",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p3i14","p1i0",[0,"2.14. Danh mục Cơ quan thu","","",-1,-1,0,"getAllTcsDmCqtAction.do?function_id=020400",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);	
+	stm_ep();           		
+	stm_ep();
+
+
+	stm_aix("p0i2","p0i1",[0,"<b>Xử lý chứng từ</b>","","",-1,-1,0,"#?function_id=030000"]);
+	stm_bpx("p5","p3",[]);
+	stm_aix("p5i0","p1i0",[0,"1. Xử lý chứng từ trong văn phòng                 ","","",-1,-1,0,"#?function_id=010400",
+	       	"_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+	stm_bpx("p2","p1",[1,2,0,1,0,3,0,0]);  
+	stm_aix("p5i1","p1i0",[0,"1.1. Lập GNT vào NSNN                  ","","",-1,-1,0,"Load_ChungTu.do?function_id=030100",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	
+	
+    stm_aix("p5i2","p1i0",[0,"1.2. Kiểm soát chứng từ tại văn phòng","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	stm_ep();
+	
+	
+	stm_aix("p5i0","p1i0",[0,"2. Xử lý chứng từ ngân hàng/điểm thu ngoài                 ","","",-1,-1,0,"#?function_id=010400",
+		    "_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+	stm_bpx("p3","p2",[1,2,0,1,0,3,0,0]);  
+	stm_aix("p5i1","p1i0",[0,"2.1. Kiểm soát chứng từ chi tiết","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	stm_aix("p5i1","p1i0",[0,"2.2. Kiểm soát chứng từ tổng hợp","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	stm_aix("p5i1","p1i0",[0,"2.3. Hoàn thiện chứng từ Ngân hàng","","",-1,-1,0,"TcsHoanThienCTu.do?function_id=030900",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	
+	stm_ep();
+	stm_aix("p5i2","p1i0",[0,"3. Tra cứu chứng từ","","",-1,-1,0,"InitTcsTraCuuChungTu.do?function_id=030300",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p5i2","p1i0",[0,"4. In chứng từ phục hồi","","",-1,-1,0,"InitTcsInChungTuPhucHoi.do?function_id=030400",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	
+	
+	stm_aix("p5i2","p1i0",[0,"5. Lập chứng từ điều chỉnh","","",-1,-1,0,"Load_Search_DieuChinh.do?function_id=030500",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	
+	
+	stm_aix("p5i2","p1i0",[0,"6. Trích TK chờ xử lý vào NSNN","","",-1,-1,0,"Load_Search_Chung_Tu_Chuyen_NSNN.do?function_id=030600",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	
+	/* stm_aix("p5i0","p1i0",[0,"7. Xử lý chứng từ hoàn                 ","","",-1,-1,0,"#?function_id=030700",
+	        "_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]); */
+	stm_aix("p5i0","p1i0",[0,"7. Xử lý chứng từ hoàn","","",-1,-1,0,"#?function_id=010400",
+	         "_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+	stm_bpx("p3","p2",[1,2,0,1,0,3,0,0]);  
+	stm_aix("p5i1","p1i0",[0,"7.1. Lập chứng từ hoàn","","",-1,-1,0,"getAllTcsQLyQDinhLHoan.do?function_id=030700",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]); 
+	
+	
+	stm_aix("p5i1","p1i0",[0,"7.2. Kiểm soát chứng từ hoàn","","",-1,-1,0,"javascript:notPrivilege();",
+	        "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	
+	// Thaipn4 - cn Lập chứng từ quyết định
+	stm_aix("p5i1","p1i0",[0,"7.3 Khôi phục dự toán hoàn thuế GTGT","","",-1,-1,0,"getAllTcsLHoan.do?function_id=030703",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	// end Thaipn4
+	stm_ep();
+	
+	// ThuTX - Xử lý chứng từ điều chỉnh
+	stm_aix("p5i0","p1i0",[0,"8. Xử lý chứng từ điều chỉnh hoàn","","",-1,-1,0,"#?function_id=031100",
+	        "_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+	stm_bpx("p3","p2",[1,2,0,1,0,3,0,0]);  
+	stm_aix("p5i1","p1i0",[0,"8.1. Điều chỉnh số chi hoàn thuế","","",-1,-1,0,"CreatCtuDieuChinh.do?function_id=031101",
+	"_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]); 
+	
+	stm_aix("p5i1","p1i0",[0,"8.2. Kiểm soát chứng từ điều chỉnh hoàn","","",-1,-1,0,"javascript:notPrivilege();",
+	"_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	// end ThuTX
+	stm_ep();	
+	
+	// dungda20220417 - Xử lý chứng từ hoàn điện tử từ Cổng DVCQG {
+	stm_aix("p5i0","p1i0",[0,"9. Xử lý chứng từ hoàn phí, lệ phí từ Cổng DVCQG","","",-1,-1,0,"#?function_id=010400",
+	        "_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+	stm_bpx("p3","p2",[1,2,0,1,0,3,0,0]);
+	stm_aix("p5i1","p1i0",[0,"9.1. Lập chứng từ hoàn phí, lệ phí","","",-1,-1,0,"getAllTcsQLyQDinhLHoanDVCQG.do?function_id=090100",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p5i1","p1i0",[0,"9.2. Kiểm soát chứng từ hoàn phí, lệ phí","","",-1,-1,0,"javascript:notPrivilege();",
+	        "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	// end dungda20220417 }
+	
+	stm_ep();
+	
+	stm_ep();	
+
+    stm_aix("p0i3","p0i1",[0,"<b>Xử lý Biên lai thu</b>","","",-1,-1,0,"#?function_id=080000"]);
+    stm_bpx("p1","p0",[1,4,0,0,0,3,0,7,100,"progid:DXImageTransform.Microsoft.Wipe(GradientSize=1.0,wipeStyle=1,motion=forward,enabled=0,Duration=0.00)",5,"progid:DXImageTransform.Microsoft.Wipe(GradientSize=1.0,wipeStyle=1,motion=reverse,enabled=0,Duration=0.00)",4,50]);
+	
+	stm_aix("p9i0","p1i0",[0,"1. Lập Biên lai thu                 ","","",-1,-1,0,"LoadBLaiThu.do?function_id=040100",
+                "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p9i1","p1i0",[0,"2. Tra cứu Biên lai thu","","",-1,-1,0,"TcsTraCuuBLai.do?function_id=040300",
+                "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p9i2","p1i0",[0,"3. Lập GNT từ BLT","","",-1,-1,0,"TcsGomBL.do?function_id=040400",
+                "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	
+	stm_aix("p9i2","p1i0",[0,"4. Lập BLT từ Bảng kê","","",-1,-1,0,"InitLapBLThuTuBKe.do?function_id=040500",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	
+
+	stm_ep();  
+
+	
+
+	stm_ai("p0i0",[0,"<b> Trao đổi TT </b> ","","",-1,-1,0,"#function_id=060000","_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,"#FFFFFF",1,"#FFFFFF",1,"","menu/bg1.gif",3,3,0,0,"#FFFFFF","#FFFFFF","#FFFFFF","#000000","10pt Tahoma","10pt Tahoma",0,0]);
+	stm_bpx("p1","p0",[1,4,0,0,0,3,0,7,100,"progid:DXImageTransform.Microsoft.Wipe(GradientSize=1.0,wipeStyle=1,motion=forward,enabled=0,Duration=0.00)",5,"progid:DXImageTransform.Microsoft.Wipe(GradientSize=1.0,wipeStyle=1,motion=reverse,enabled=0,Duration=0.00)",4,50]);
+	
+	
+		
+ 	
+	stm_aix("p5i0","p1i0",[0,"1. Trao đổi với các hệ thống nội bộ KBNN                 ","","",-1,-1,0,"#?function_id=010400",
+	              	        "_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+          	stm_bpx("p3","p2",[1,2,0,1,0,3,0,0]);  
+          	stm_aix("p1i2","p1i0",[0,"1.1 Upload file điểm thu ","","",-1,-1,0,"openTdttDThuUploadFormAction.do?function_id=060800",
+                    "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+        	stm_aix("p1i2","p1i0",[0,"1.2 Nhận dữ liệu điểm thu  ","","",-1,-1,0,"openTdttDThuFormAction.do?function_id=060700",
+                    "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);        	
+        	stm_aix("p1i2","p1i0",[0,"1.3 Nhận Biên lai thu từ ngân hàng/điểm thu ","","",-1,-1,0,"InitNhanBLTAction.do?function_id=061000",
+                    "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+        	stm_aix("p1i2","p1i0",[0,"1.4 Tải gói tin cho điểm thu","","",-1,-1,0,"initDownloadAction.do?function_id=061600",
+        	        "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+            
+        	stm_aix("p1i2","p1i0",[0,"1.5 Kết xuất dữ liệu cho Tabmis - GL","","",-1,-1,0,"openTdttTabmis_GL_FormAction.do?function_id=061100",
+        	        "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+        	   
+        	 
+         	stm_aix("p1i2","p1i0",[0,"1.6 Kết xuất dữ liệu cho Tabmis - AR ","","",-1,-1,0,"javascript:notPrivilege();",
+         	        "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+         	    
+         	stm_aix("p1i2","p1i0",[0,"1.7 Kết xuất dữ liệu sang KTKB ","","",-1,-1,0,"javascript:notPrivilege();",
+                    "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);    	
+	stm_ep();
+	stm_aix("p5i0","p1i0",[0,"2. Trao đổi với cơ quan thu                 ","","",-1,-1,0,"#?function_id=010400",
+	              	        "_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+          	stm_bpx("p3","p2",[1,2,0,1,0,3,0,0]);  
+        	stm_aix("p1i2","p1i0",[0,"2.1 Kết xuất dữ liệu cho Cơ quan thu ","","",-1,-1,0,"javascript:notPrivilege();",
+        	        "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+        	stm_aix("p1i2","p1i0",[0,"2.2 Tạo bảng kê điện tử","","",-1,-1,0,"openTaoBangKeDienTu.do?function_id=061200",
+        	        "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+        	stm_aix("p1i2","p1i0",[0,"2.3 Gửi lại bảng kê","","",-1,-1,0,"initGuiLaiBKAction.do?function_id=061300",
+        	        "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+        	stm_aix("p1i2","p1i0",[0,"2.4 Theo dõi bảng kê","","",-1,-1,0,"initTheodoiBKAction.do?function_id=061400",
+        	        "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+        	stm_aix("p1i2","p1i0",[0,"2.5 Tìm kiếm thông tin của gói tin","","",-1,-1,0,"initSearchGoiTinAction.do?function_id=061500",
+        	        "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+    stm_ep();
+	stm_aix("p5i0","p1i0",[0,"3. Trao đổi với Ngân hàng                 ","","",-1,-1,0,"#?function_id=010400",
+	              	        "_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+           	stm_bpx("p3","p2",[1,2,0,1,0,3,0,0]);  
+           	stm_aix("p1i2","p1i0",[0,"3.1 Nhận dữ liệu chứng từ ngân hàng ","","",-1,-1,0,"openTdttNhanChungTuNganHangAction.do?function_id=062000",
+                    "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);	
+         	stm_aix("p1i3","p1i0",[0,"3.2 Quản lý đối chiếu","","",-1,-1,0,"InitTcsTheoDoiDoiChieuCTAction.do?function_id=062100",
+        		    "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+         	stm_aix("p1i3","p1i0",[0,"3.3 Quản lý bảng kê ","","",-1,-1,0,"InitTcsTheoDoiBangKeBLTAction.do?function_id=062200",
+        		    "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);	
+         	stm_aix("p1i2","p1i0",[0,"3.4 Quản lý điều chỉnh từ ngân hàng ","","",-1,-1,0,"/InitTheoDoiDieuChinh.do?function_id=062300",
+        	        "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+         	stm_aix("p1i3","p1i0",[0,"3.5 Nới giờ giao dịch ","","",-1,-1,0,"javascript:notPrivilege();",
+                    "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+         	  stm_aix("p1i3","p1i0",[0,"3.6 Báo cáo tổng hợp đối chiếu             ","","",-1,-1,0,"InitTcsBKeTHDoiChieuAction.do?function_id=071500",
+         	         "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+    stm_ep();
+    
+    stm_aix("p5i0","p1i0",[0,"4. Quản lý tra soát                      ","","",-1,-1,0,"#?function_id=062600",
+	              	        "_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+          	stm_bpx("p3","p2",[1,2,0,1,0,3,0,0]);  
+          	stm_aix("p1i2","p1i0",[0,"4.1 Quản lý tra soát","","",-1,-1,0,"InitQuanLyTraSoat.do?function_id=062600",
+        	        "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+           	stm_aix("p1i2","p1i0",[0,"4.2 Duyệt điện tra soát","","",-1,-1,0,"javascript:notPrivilege();",
+        	        "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+    stm_ep();
+	
+    stm_aix("p1i2","p1i0",[0,"5. Quản lý dữ liệu truyền nhận ","","",-1,-1,0,"initTdttDLTNAction.do?function_id=062700",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+  //  stm_ep();
+    
+    
+	
+   //SK
+stm_aix("p5i0","p1i0",[0,"6. Quản lý biên lai thu                 ","","",-1,-1,0,"#?function_id=080100",
+	              	        "_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor2]);
+    stm_bpx("p3","p2",[1,2,0,1,0,3,0,0]);
+	
+    stm_aix("p1i2","p1i0",[0,"6.1 Hoàn thiện biên lai thu ngân hàng                 ","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	
+	stm_aix("p1i2","p1i0",[0,"6.2 Kết xuất biên lai thu cho TTTĐ-BTC","","",-1,-1,0,"javascript:notPrivilege();",
+		    "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);	
+	
+	stm_aix("p1i2","p1i0",[0,"6.3 Quản lý đối chiếu biên lai thu","","",-1,-1,0,"javascript:notPrivilege();",
+		    "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	
+	stm_aix("p1i2","p1i0",[0,"6.4 Quản lý tra soát biên lai thu","","",-1,-1,0,"javascript:notPrivilege();",
+		   "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+	
+	stm_aix("p1i2","p1i0",[0,"6.5 Duyệt tra soát gắn với biên lai thu","","",-1,-1,0,"javascript:notPrivilege();",
+			   "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);
+		
+	stm_ep();
+	
+	stm_ep();
+	
+	
+	
+	
+	stm_ai("p0i0",[0,"<b> Xử lý cuối ngày</b>","","",-1,-1,0,"#","_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,"#FFFFFF",1,"#FFFFFF",1,"","menu/bg1.gif",3,3,0,0,"#FFFFFF","#FFFFFF","#FFFFFF","#000000","10pt Tahoma","10pt Tahoma",0,0]);
+	stm_bpx("p1","p0",[1,4,0,0,0,3,0,7,100,"progid:DXImageTransform.Microsoft.Wipe(GradientSize=1.0,wipeStyle=1,motion=forward,enabled=0,Duration=0.00)",5,"progid:DXImageTransform.Microsoft.Wipe(GradientSize=1.0,wipeStyle=1,motion=reverse,enabled=0,Duration=0.00)",4,50]);
+	stm_aix("p1i3","p1i0",[0,"1. Lập bảng kê chứng từ             ","","",-1,-1,0,"InitTcsBangKeChungTuAction.do?function_id=070600",
+	                "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p1i3","p1i0",[0,"2. Lập bảng kê chứng từ hoàn             ","","",-1,-1,0,"InitTcsBangKeCTuHoanAction.do?function_id=071700",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p1i3","p1i0",[0,"3. Lập bảng kê chi tiết thu phạt             ","","",-1,-1,0,"InitChiTietThuPhat.do?function_id=070100",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p1i3","p1i0",[0,"4. Lập bảng kê tổng hợp tình hình thu phạt             ","","",-1,-1,0,"InitTongHopThuPhat.do?function_id=070300",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p1i3","p1i0",[0,"5. Báo cáo thu phạt trên toàn địa bàn             ","","",-1,-1,0,"InitTongHopDBThuPhat.do?function_id=071200",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	//stm_aix("p1i3","p1i0",[0,"5. Lập phiếu kế toán             ","","",-1,-1,0,"InitTcsBangKeChungTuAction.do?function_id=070900",
+           // "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+	stm_aix("p1i3","p1i0",[0,"6. Lập báo cáo hoàn trả             ","","",-1,-1,0,"InitTcsBangKeHoanTraAction.do?function_id=071000",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+    stm_aix("p1i3","p1i0",[0,"7. Thư tra soát             ","","",-1,-1,0,"InitTcsBangKeTraSoatAction.do?function_id=071100",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+    stm_aix("p1i3","p1i0",[0,"8. Lập báo cáo tổng hợp            ","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor3,fontcolor4]);    
+    stm_aix("p1i3","p1i0",[0,"9. Quản lý chốt số liệu báo cáo           ","","",-1,-1,0,"javascript:notPrivilege();",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor3,0,bgcolor3,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor4]);
+  
+    stm_aix("p1i3","p1i0",[0,"10. Báo cáo tổng hợp tra soát             ","","",-1,-1,0,"InitTcsBKeTHTraSoatAction.do?function_id=071600",
+            "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+    stm_aix("p1i3","p1i0",[0,"11. Bảng kê chứng từ ngân hàng chậm kết chuyển","","",-1,-1,0,"SearchBangKeCtuNHChamKetChuyen.do?function_id=070103",
+	         "_self","","","","",0,0,0,"","",0,0,0,0,1,bgcolor1,0,bgcolor2,0,"","",3,3,1,1,bordercolor1,bordercolor2,fontcolor1,fontcolor1]);
+    stm_ep();
+    stm_ai("p0i0",[0,"<b> Trợ giúp</b>","","",-1,-1,0,"javascript:Help()","_self","","","","",0,0,0,"menu/icon1.gif","menu/icon2.gif",7,7,0,0,1,"#FFFFFF",1,"#FFFFFF",1,"","menu/bg1.gif",3,3,0,0,"#FFFFFF","#FFFFFF","#FFFFFF","#000000","9pt Tahoma","9pt Tahoma",0,0]);
+    stm_em();   
+  	</script>
+	</td>
+</tr>
+</table>
+
+<table width="770" border="0" align="center" cellpadding="0" cellspacing="0" background="/images/bg1.jpg">
+  <tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="16"><img src="/images/navi1.jpg" width="16" height="25"></td>
+        <td width="42%" background="/images/navi2.jpg" class="title2">
+         				KBNN khu vực XVIII - Phòng Kế toán Nhà nước : 0511
+        </td>
+        <td width="50"><img src="/images/navi3.jpg" width="46" height="25"></td>
+        <td width="25%%" background="/images/navi22.jpg"><SPAN class="textlink3">Ngày làm việc: 09/12/2025</span> 
+        <td width="32%" background="/images/navi22.jpg"><SPAN class="textlink3">Người sử dụng: Lan Phung Van</span> 
+      </tr>	  
+      
+    </table>
+    <br>
+    <table width="99%" border="0" cellspacing="0" cellpadding="0">
+   	  
+      <tr>
+        <td width="35"><img src="/images/B1.jpg" width="35" height="15"></td>
+        <td background="/images/B2.jpg"></td>
+        <td width="12"><img src="/images/B3.jpg" width="12" height="15"></td>
+      </tr>
+      
+      <tr>
+        <td background="/images/B4.jpg">&nbsp;</td>
+        <td>
+        
+
+
+
+
+
+
+
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/htm;charset=UTF-8" />
+<script type="text/javascript" src="/scripts/tcs.js"></script>
+
+<script src="/scripts/jquery.js" type="text/javascript"></script>
+<script src="/scripts/jquery.table_navigation.js" type="text/javascript"></script>
+<script src="/scripts/actb/actb.js" type="text/javascript"></script>
+<script src="/scripts/actb/common.js" type="text/javascript"></script>
+<script src="/scripts/json.js" type="text/javascript"></script>
+<script src="/scripts/prototype.js" type="text/javascript"></script>
+<script src="/TCS/TraCuuChungTu/TcsTraCuuChungTu.js" type="text/javascript"></script>
+<script language="javascript" type="text/javascript">
+
+window.onload = function()
+{			 
+	var tongTien = document.getElementById("tongTienchungtu");
+	toFormatNumberVN_TCS(tongTien);	
+}
+function displayTab(tab) {
+	  selectTab(tab);
+	  if(tab==tdk_ChungTu)
+	  {
+	      document.getElementById("tdTong").style.height = "430";
+	  }
+	  if (tab==tkq)
+	  {
+	      document.getElementById("tdTong").style.height = "470";	      
+	  }  
+}	
+function blockKeySpecial(e)
+{
+	var key;		
+ 
+	if(window.event) // IE
+	{
+		key = e.keyCode;
+	}
+	else if(e.which) // Netscape/Firefox/Opera
+	{
+		key = e.which;
+	}        
+        if(key==37||key==38||key==39||key==40||key==16	//arrow key
+		||key==35||key==36||key==9					//home,end,tab
+		||key==46||key==8					//del,insert,backspace
+		||(key>31 && key<44)||(key > 57&& key < 65)||(key  >90 && key<97)||( key >123 && key <127))//Cac ki tu dac biet
+            event.returnValue = false;
+        else return textToUpper();
+}
+
+/*******************************************************************/
+	function traCuuCtu(param){
+		var p_cot = document.TcsDKTraCuuChungTuForm.p_cot.value;
+		if(p_cot != null && p_cot != '0'){
+			var date_Thucte = document.TcsDKTraCuuChungTuForm.date_Thucte.value;
+			if(date_Thucte == null || date_Thucte == '' || date_Thucte.trim() == ""){
+				alert('Phải nhập ngày chứng từ');
+				return;
+			}
+		}
+		sbSearch(param);
+	}
+	
+	function inbangke(){
+		var p_cot = document.TcsDKTraCuuChungTuForm.p_cot.value;
+		var shkbCT = document.TcsDKTraCuuChungTuForm.ghi_Chu.value;
+		newWindow1280710('/PrintTcsTraCuuChungTuAction.do?cot='+p_cot+'&tk_no=&ma_Cqthu=&ma_Nh_B=&kb_Thu_Ho=&hinh_Thuc=&ma_LThue=&tk_No=&tk_Co=&tk_Ns=&so_CT_from=&so_CT_to=&ma_Nnthue=&ma_Dbhc=&date_Form=08/12/2025&date_To=09/12/2025&ky_Thue=&so_TK=&ngay_Tk=&lhxnk=&so_Tien=&so_BK=&ngay_BK=&ma_Nv=&ma_Chuong=&so_Bt=&ma_Nt=&trang_Thai=05&so_Khung=&so_May=&ma_Ndkt=&ma_Nkt=&ten_Nh_A=&ma_lo=&shkbCT='+shkbCT+'&__action=PRINT','window3');	
+	}
+  
+  
+  function sbSearchLo(){
+	    var ma_lo = document.TcsDKTraCuuChungTuForm.ma_lo.value;
+	    var ngay_ct_from = document.TcsDKTraCuuChungTuForm.date_Form.value;
+	    var ngay_ct_to = document.TcsDKTraCuuChungTuForm.date_To.value;
+	    var width  = 800;
+	 	var height = 600;
+		var left   = 0;
+	 	var top    = 0;
+	 	var params = 'width='+width+', height='+height;
+	 	params += ', top='+top+', left='+left;
+	 	params += ', directories=no';
+	 	params += ', location=no';
+	 	params += ', menubar=no';
+	 	params += ', resizable=yes';
+	 	params += ', scrollbars=yes';
+	 	params += ', status=no';
+	 	params += ', toolbar=no';
+		p_keyctu  = 'ma_lo='+ma_lo;
+		p_keyctu += '&ngay_ct_from='+ngay_ct_from;
+		p_keyctu += '&ngay_ct_to='+ngay_ct_to;
+		p_link = '/SearchMaLo.do?' + p_keyctu;
+		window.open('' + p_link,'',params);
+  }  	  
+	  
+
+  function checkIntervalDate4()
+  {
+
+  	   var fromDate = document.TcsDKTraCuuChungTuForm.date_Form.value;
+	   var toDate = document.TcsDKTraCuuChungTuForm.date_To.value;
+	   var leng1 =fromDate.length ;
+  	   var leng2 =toDate.length ;
+  		
+  		if (CompareDate(fromDate, toDate) == -1){
+  		        alert("Từ ngày phải trước đến ngày");
+  		        document.forms[0].date_To.focus();
+  		        document.forms[0].date_To.value = "";
+  		        return;
+  		}
+  		
+  			if(leng1 =='10' && leng2  =='10' ) {
+  				var year_1   = parseInt(fromDate.substring(6,10));
+  				var year_2   = parseInt(toDate.substring(6,10));	
+  				var tu_thang = parseInt(fromDate.substring(3,5));
+  				var den_thang = parseInt(toDate.substring(3,5));
+  				if(year_2 !=year_1 ) {
+  					alert("Chỉ cho phép tra cứu dữ liệu trong năm");
+  			        document.forms[0].date_To.focus();
+  			        document.forms[0].date_To.value = "";
+  			        return;
+  				}
+  				
+  			}
+  }
+</script>
+</head>
+<script type="text/javascript">
+    jQuery.tableNavigation({
+        select_event: 'mouseover',
+        selected_class: 'TR_Selected'
+    });
+  </script>
+  <script> 	
+    window.history.forward(1); 
+	document.attachEvent("onkeydown", EventHandler); 	
+	
+</script>
+<body class="bodyNew">
+<table width="100%" align="center" cellpadding="0" cellspacing="0">
+		<tr>
+			<td width="13"><img
+				src="/images/T1.jpg" width="13"
+				height="30"></img></td>
+			<td width="50%"
+				background="/images/T2.jpg"><span
+				class="title2">Tra cứu chứng từ</span></td>
+			<td width="62"><img
+				src="/images/T3.jpg" width="62"
+				height="30"></img></td>
+			<td width="45%"
+				background="/images/T4.jpg">&nbsp;</td>
+			<td width="4"><img
+				src="/images/T5.jpg" width="4"
+				height="30"></img></td>
+		</tr>
+	</table>
+<table width="100%" border="1" bgcolor="#E7F1FE" bordercolor="#B0C4DE"
+	cellpadding="0" cellspacing="0" style="border-collapse: collapse">
+	<tr>
+		<td height="410" valign="top" id="tdTong">
+		<table width="100%" border="0" align="center" cellpadding="0"
+			cellspacing="0">
+			<tr>
+				<td>
+				<table width="100%" border="0" cellpadding="0" bgcolor="#E7F1FE"
+					cellspacing="0" align="center">
+					<tr>
+						<td width="6"><img
+							src="/images/tab1.jpg" width="6"
+							height="27"></td>
+						<td background="/images/tab2.jpg">
+						<table width="100%" border="1" align="center" cellpadding="1"
+							cellspacing="1" bordercolor="#96CDFA"
+							style="border-collapse: collapse">
+							<tr>
+								<td id="ctrlDkTab_ChungTu" width="50%" height="21"
+									class="textlink">
+								<div align="center"><a
+									href="javascript:displayTab(tdk_ChungTu)" class="textlink">Điều
+								kiện tra cứu</a></div>
+								</td>
+								<td id="ctrlKqTab" width="50%" class="textlink">
+								<div align="center"><a href="javascript:displayTab(tkq)"
+									class="textlink">Kết quả tra cứu </a></div>
+								</td>
+							</tr>
+						</table>
+						</td>
+						<td width="41"><img
+							src="/images/tab3.jpg" width="41"
+							height="27"></td>
+						<td background="/images/tab4.jpg"
+							width="40%">&nbsp;</td>
+						<td width="3"><img
+							src="/images/tab5.jpg" width="3"
+							height="27"></td>
+					</tr>
+				</table>
+
+				</td>
+			</tr>
+		</table>
+		<!-- Xu ly TAB -->
+		<table width="100%" border="0" align="center" cellpadding="0"
+			cellspacing="0">
+			<form name="TcsDKTraCuuChungTuForm" method="post" action="/searchTcsTraCuuChungTu.do">
+				<tr>
+					<td width="100%">
+					<div id="dkTab_ChungTu" style="position: absolute; overflow: auto">
+					<table width="100%" border="0" align="left" cellpadding="0"
+						cellspacing="0" bordercolor="#96CDFA"
+						style="border-collapse: collapse">
+						<tr>
+							<td height="22" class="promptText" width = "100%">
+							&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Nhập
+							điều kiện tra cứu phần thông tin chung </b></td>
+							<td>&nbsp;</td>
+						</tr>
+						<tr>
+							<td width="50%" valign="top">
+							<table width="100%" border="1" align="left" cellpadding="1"
+								cellspacing="1" bordercolor="#96CDFA"
+								style="border-collapse: collapse">
+								<tr>
+									<td>
+									<table width="100%" border="0" align="left" cellpadding="0"
+										cellspacing="0" bordercolor="#96CDFA"
+										style="border-collapse: collapse">
+										
+										<tr>
+											<td class="promptText width paddingLeft" width="80">SHKB</td>
+											<td class="promptText" colspan="3">
+											<table border="0" cellpadding="0" width="120%" cellspacing="0">
+												<tr>
+													<td width="20%">
+													
+ 													
+	 													<select name="shkb" onchange="getTenKhoBac();" class="width90" id="id_shkb"><option value="0511" selected="selected">0511</option>
+																	
+																		<option value="0512">0512</option>
+																	
+																		<option value="0513">0513</option>
+																	
+																		<option value="0514">0514</option>
+																	
+																		<option value="0515">0515</option>
+																	
+																		<option value="0516">0516</option>
+																	
+																		<option value="0517">0517</option>
+																	
+																		<option value="0518">0518</option>
+																	
+																		<option value="0519">0519</option>
+																	
+																		<option value="0520">0520</option>
+																	
+																		<option value="0521">0521</option>
+																	
+																		<option value="0522">0522</option>
+																	
+																		<option value="0523">0523</option>
+																	
+																		<option value="0524">0524</option>
+																	
+																		<option value="0525">0525</option>
+																	
+																		<option value="0526">0526</option>
+																	
+																		<option value="0527">0527</option>
+																	
+																		<option value="0528">0528</option>
+																	
+																		<option value="0529">0529</option>
+																	
+																		<option value="0530">0530</option>
+																	
+																		<option value="0564">0564</option>
+																	
+																		<option value="0565">0565</option>
+																	
+																		<option value="0568">0568</option>
+																	
+																		<option value="0569">0569</option>
+																	
+																		<option value="0570">0570</option>
+																	
+																		<option value="0571">0571</option>
+																	
+																		<option value="0573">0573</option>
+																	
+																		<option value="0712">0712</option>
+																	
+																		<option value="0714">0714</option>
+																	
+																		<option value="0717">0717</option>
+																	
+																		<option value="0718">0718</option>
+																	
+																		<option value="1872">1872</option>
+																	
+																		<option value="1911">1911</option>
+																	
+																		<option value="1912">1912</option>
+																	
+																		<option value="1913">1913</option>
+																	
+																		<option value="1914">1914</option>
+																	
+																		<option value="1915">1915</option>
+																	
+																		<option value="1916">1916</option>
+																	
+																		<option value="1917">1917</option>
+																	
+																		<option value="1918">1918</option>
+																	
+																		<option value="1921">1921</option></select>
+													
+													
+ 													
+														
+														</td>
+													<td>
+													
+														
+													
+													<input type="text" name="ten_kb" value="KBNN khu vực XVIII - Phòng Kế toán Nhà nước" onkeydown="if(event.keyCode==13) event.keyCode=9;" readonly="readonly" style="width: 79%;" class="fieldTextCode" id="id_ten_kb">&nbsp;
+														<a id="id_lov_shkb"
+														href="javascript:newWindow650480('/common/search/SearchKBacChild.jsp?r_field1=shkb&r_field2=ten_kb&r_field3=all','window3')"
+														onkeydown="if(event.keyCode==13) event.keyCode=9;"> <img
+														src="/images/select.gif"
+														border="0" /> </a>
+													
+													 
+													 
+														
+														</td>													
+												</tr>
+											</table>
+											</td>
+										</tr>
+										<tr>
+											<td class="promptText width paddingLeft" width="80">Loại thuế</td>
+											<td colspan="3">
+                							<select name="ma_lthue" class="selectBox"><option value="" selected="selected">Tất cả</option>
+               								
+                        					<option value="01">Khoản thu do cơ quan thuế quản lý</option>
+               								
+                        					<option value="03">Khoản thu do cơ quan khác quản lý</option>
+               								
+                        					<option value="04">Khoản thu do cơ quan hải quan quản lý</option></select>
+											</td>
+										</tr>
+										<tr>
+											<td class="promptText width paddingLeft">Tài khoản nợ</td>
+											<td class="promptText width" ><input type="text" name="tk_no" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" class="fieldText"></td>
+											<td class="promptText width" >Tài khoản có</td>
+											<td class="promptText width"><input type="text" name="tk_co" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" class="fieldText"></td>
+										</tr>
+										<tr>
+											<td class="promptText width paddingLeft">Từ số CT</td>
+											<td class="promptText width"><input type="text" name="tu_soctu" maxlength="23" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onblur="formatSoctu(this);" class="fieldText"></td>
+											<td class="promptText width paddingLeft">Đến số CT</td>
+											<td class="promptText width" ><input type="text" name="den_soctu" maxlength="23" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onblur="formatSoctu(this);" class="fieldText"></td>
+										</tr>
+										<tr>
+											<td class="promptText width paddingLeft">Mã NNT</td>
+											<td class="promptText width"><input type="text" name="ma_Nnthue" maxlength="15" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onblur="autoGetNNT()" class="fieldText"></td>
+											<td class="promptText width paddingLeft">Tên NNT</td>
+											<td class="promptText width"><input type="text" name="ten_Nnthue" maxlength="30" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" class="fieldText"></td>
+										</tr>
+										<!--<tr>
+											<td class="promptText width paddingLeft">Mã ĐBHC</td>
+											<td class="promptText" colspan="3">
+											<table border="0" cellpadding="0" cellspacing="0">
+												<tr>
+													<td ><input type="text" name="ma_Dbhc" maxlength="5" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onkeypress="textToUpper();" onblur="autoGetDBHC();" style="width: 95px !important;" class="promptText width90"></td>
+													<td>&nbsp;<input type="text" name="ten_Dbhc" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" readonly="readonly" style="width: 130" class="fieldTextCode">&nbsp;
+														<a
+														href="javascript:newWindow650480('/common/search/SearchDiaban.jsp?r_field1=ma_Dbhc&r_field2=ten_Dbhc&r_field3=0','window3')"
+														onkeydown="if(event.keyCode==13) event.keyCode=9;"> <img
+														src="/images/select.gif"
+														border="0" /> </a>
+														</td>													
+												</tr>
+											</table>
+											</td>
+										</tr>
+										--><tr>
+											<td class="promptText width paddingLeft">CQ thu</td>
+											<td class="promptText" colspan="3">
+											<table border="0" cellpadding="0" cellspacing="0">
+												<tr>
+													<td><input type="text" name="ma_Cqthu" maxlength="7" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onblur="autoGetCQThu();" style="width: 95px !important;" class="promptText width90"></td>
+													<td>&nbsp;<input type="text" name="ten_Cqthu" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" readonly="readonly" style="width: 130" class="fieldTextCode">&nbsp;
+														<a
+														href="javascript:newWindow650480('/common/search/SearchCQThu.jsp?r_field1=ma_Cqthu&r_field2=ten_Cqthu','window3')"
+														onkeydown="if(event.keyCode==13) event.keyCode=9;"> <img
+														src="/images/select.gif"
+														border="0" /> </a>
+														</td>
+													
+												</tr>
+											</table>
+											</td>
+										</tr>
+										<tr>
+											<td class="promptText width paddingLeft">NH chuyển</td>
+											<td class="promptText" colspan="3">
+											<table border="0" cellpadding="0" cellspacing="0">
+												<tr>
+													<td ><input type="text" name="ma_Nh_B" maxlength="10" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onblur="autoGetNganHang_B();" style="width: 95px !important;" class="promptText width90"></td>
+													<td>&nbsp;<input type="text" name="ten_Nh_B" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" readonly="readonly" style="width: 130" class="fieldTextCode">&nbsp;
+														<a
+													href="javascript:newWindow650480('/common/search/SearchNganHang.jsp?r_field1=ma_Nh_B&r_field2=ten_Nh_B','window3')"
+													onkeydown="if(event.keyCode==13) event.keyCode=9;"> <img
+													src="/images/select.gif"
+													border="0" /> </a>
+														</td>													
+												</tr>
+											</table>
+											</td>
+										</tr>										
+										<tr>
+											<td class="promptText width paddingLeft">Số tiền NT </td>
+											<td class="promptText width">
+												<input type="text" name="tien_nt" maxlength="20" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onkeypress="return justNumbers(event)" class="fieldText"></td>
+											<td class="promptText width paddingLeft">Số CT gốc</td>
+											<td class="promptText width" ><input type="text" name="so_ctu_goc" maxlength="20" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onblur="formatSoctu(this)" class="fieldText"></td>
+										</tr>
+										<tr>
+											<td class="promptText width paddingLeft">Mã NT</td>
+											<td class="promptText width"><input type="text" name="ma_nt" maxlength="5" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onkeypress="return blockKeySpecial(event);" class="fieldText"></td>
+											<td class="promptText width paddingLeft">ĐVSDNS vế có</td>
+											<td class="promptText width" ><input type="text" name="dvsdns" maxlength="7" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onblur="formatSoctu(this)" class="fieldText"></td>
+										</tr>
+										<tr>
+											<td class="promptText width paddingLeft">Số QĐ hoàn</td>
+											<td class="promptText width"><input type="text" name="so_qd_hoan" maxlength="30" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" class="fieldText"></td>
+											<td class="promptText width paddingLeft">Ngày QĐ hoàn</td>
+											<td class="promptText width" ><input type="text" name="ngay_qd_hoan" maxlength="7" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onblur="CheckDate(this);" class="fieldText"></td>
+										</tr>
+										<tr>
+											<td class="promptText width paddingLeft">Số lệnh hoàn</td>
+											<td class="promptText width"><input type="text" name="so_lenh_hoan" maxlength="30" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" class="fieldText"></td>
+											<td class="promptText width paddingLeft">Ngày lệnh hoàn</td>
+											<td class="promptText width" ><input type="text" name="ngay_lap_lenh" maxlength="10" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onblur="CheckDate(this);" class="fieldText"></td>
+										</tr>
+									</table>
+									</td>
+								</tr>
+								
+							</table>
+							</td>
+							<td width="50%" valign="top">
+							<table width="99%" border="1" cellpadding="1" cellspacing="1"
+								bordercolor="#96CDFA" style="border-collapse: collapse">
+								<tr>
+									<td>
+
+									<table width="100%" border="0" align="left" cellpadding="0"
+										cellspacing="0" bordercolor="#96CDFA"
+										style="border-collapse: collapse">
+
+										<tr>
+											<td class="promptText" width="40">
+												<div style="width: 55">&nbsp;Từ ngày</div>
+											</td>
+											<td class="promptText" width="150"><input type="text" name="date_Form" maxlength="10" value="08/12/2025" onkeydown="if(event.keyCode==13) event.keyCode=9;" onblur="CheckDate(this); checkIntervalDate4();" style="width: 113" class="fieldTextCenter" id="tu_ngay_ct"></td>
+											<td class="promptText" width="65"><div style="width: 55">Đến ngày</div></td>
+											<td class="promptText" width="140"><input type="text" name="date_To" maxlength="10" value="09/12/2025" onkeydown="if(event.keyCode==13) event.keyCode=9;" onblur="CheckDate(this);checkIntervalDate4();" style="width: 100" class="fieldTextCenter" id="den_ngay_ct"></td>
+										</tr>
+										<tr>
+											<td width="35%" colspan="2">
+												<table width="99%" border="1" align="left" cellspacing="0"
+													height="50%"
+													style="border-collapse: collapse; border-color: #96CDFA;">
+												<tr>
+													<!-- <td height="22" bgcolor="#F0F0F0" class="promptText" width="20" > -->
+													
+													<!-- </td> -->
+													<td width="16%"> <div style="padding-left: 3px;  float: left;"><input type="checkbox" 
+														name="dthuAll" 
+														onclick="switchCheckAll('dthuMa','dthuAll');"></input></div></td>
+													<td height="24"  width="80%"
+														background="/images/bg_Title.jpg"
+														class="title">
+														
+														&nbsp; Điểm thu</td>
+												</tr>
+												<tr>
+													<td colspan='2'>
+														<div style="height: 125px; overflow: auto;">
+															
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="01"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">Diem thu VP</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="02"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">Diem thu 02</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="03"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">Diem thu 03</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="10"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">Ngan hang NNPTNT</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="21"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">AGRIBANK</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="22"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">Diem thu ngan hang Nong nghiep</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="23"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">Diem thu ngan hang Dau tu</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="24"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">Diem thu ngan hang Cong thuong</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="25"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">Diem thu ngan hang SEABANK</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="26"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">Diem thu ngan hang TECHCOMBANK</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="27"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">Diem thu ngan hang SHB</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="28"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">VPBANK</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="29"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">Ngan hang HDBANK</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="30"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">Ngan hang MSB</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="31"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">Ngân hàng TMCP Lộc Phát Việt Nam</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="32"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">NHTM ACB</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="33"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">NHTM OCB</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="34"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">TIENPHONGBANK</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="35"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">SACOMBANK</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="36"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">EXIMBANK</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="37"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">SAIGONBANK</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="38"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">ANBINH BANK</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="39"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">VIETBANK</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="68"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">Diem thu ngan hang Ngoai thuong</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="86"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">Diem thu ngan hang Quan doi</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="98"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">Lien Ngan Hang</div></td>
+																	</tr>
+																	</table>
+																
+																	<table>
+																	<tr>
+																		<td class="promptText" width="28">
+																			<div align="center"><input type="checkbox"
+																				name="dthuMa" value="99"
+																				onclick="setValueCheckAll('dthuMa','dthuAll');" /></div>
+																				<input type="hidden" name="dthuMa_Value" value="0" /></td>
+																		<td class="fieldText" width="85">
+																			<div align="left">VP.KBNN LONG AN</div></td>
+																	</tr>
+																	</table>
+																
+															
+														</div>														
+													</td>
+												</tr>												
+												</table>													
+											</td>
+											<td colspan="2" width="65%">
+											<table width="99%" border="0" align="left" cellpadding="0"
+												cellspacing="0" bordercolor="#96CDFA"
+												style="border-collapse: collapse">
+												<tr>
+													<td class="promptText" width="65"><div style="width: 55">Kỳ thuế</div></td>
+													<td class="promptText" width="140"><input type="text" name="ky_Thue" maxlength="10" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onblur="javascript:mask(this.value,this,'2','/');CheckDateOrQuy(this);" style="width: 100" class="fieldText"></td>
+												</tr>
+												<tr>
+													<td class="promptText" width="65">Số bảng kê</td>
+													<td class="promptText" width="140"><input type="text" name="so_BK" maxlength="10" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onkeypress="return blockKeySpecial(event);" style="width: 100" class="fieldText"></td>
+												</tr>
+												<tr>
+													<td class="promptText" width="65">Số tờ khai</td>
+													<td class="promptText" width="140"><input type="text" name="so_tkhai" maxlength="20" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onkeypress="return blockKeySpecial(event);" style="width: 100" class="fieldText"></td>
+												</tr>
+												<tr>
+													<td class="promptText" width="65">Trạng thái</td>
+													<td class="promptText" width="150">
+														<select name="trang_Thai" onkeydown="if(event.keyCode==13) event.keyCode=9;" style="width: 100" class="selectBox"><option value="">[Tất cả]</option>														
+															<option value="00">Chưa kiểm soát</option>
+															<option value="01">Đã kiểm soát</option>
+															<option value="02">Kiểm soát lỗi</option>
+															<option value="03">Đã huỷ</option>
+															<option value="04">Thủ quỹ lập</option>
+															<option value="05" selected="selected">Chứng từ nhận lỗi</option>
+															<option value="06">Chờ hoàn thiện</option></select>
+													</td>
+													
+												</tr>
+												
+		
+												<tr>
+													<td class="promptText" width="65">Số tiền</td>
+													<td class="promptText" width="140"><input type="text" name="so_Tien" maxlength="20" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onkeypress="return justNumbers(event)" onblur="checkIsNumber1(this,'Số tiền')" style="width: 100" class="fieldText"></td>
+												</tr>
+												<tr>
+													<td class="promptText" width="65">NV lập</td>
+													<td class="promptText" width="140"><input type="text" name="ma_Nv" maxlength="30" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onkeypress="return textToUpper();" style="width: 100" class="fieldText"></td>
+												</tr>
+												
+												<tr>
+													<td class="promptText" width="65">NV H.Thiện</td>
+													<td class="promptText" width="140"><input type="text" name="nv_hoan_thien" maxlength="30" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onkeypress="return textToUpper();" style="width: 100" class="fieldText"></td>
+												</tr>
+												<tr>
+													
+												</tr>												
+											</table>
+											</td>
+										</tr>
+
+										<tr>
+											<td class="promptText">Niên độ</td>
+											<td class="promptText" width="115"><select name="nien_do" onkeydown="if(event.keyCode==13) event.keyCode=9;" class="selectBox"><option value="" selected="selected">[Tất cả]</option>
+												<option value="1">Năm nay</option>												
+												<option value="0">Năm trước</option></select></td>											
+											
+											
+											<td class="promptText" width="80">Số BT </td>
+											<td class="promptText" width="140"><input type="text" name="so_Bt" maxlength="5" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onkeypress="return justNumbers(event);" onblur="checkIsNumber(this,'Số bút toán ');" style="width: 100" class="fieldText"></td>
+										</tr>
+									
+										<tr>
+											<td class="promptText">COT </td>
+											<td class="promptText" width="115">
+												<select name="p_cot" onkeydown="if(event.keyCode==13) event.keyCode=10;" class="selectBox"><option value="0" selected="selected">[Tất cả]</option>
+													<option value="1">Sau COT</option>
+													<option value="2">Trong COT</option></select>
+											</td>											
+											<td class="promptText" width="80">Ngày CT</td>
+											<td class="promptText" width="140"><input type="text" name="date_Thucte" maxlength="11" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onblur="CheckDate(this);" style="width: 100" class="fieldTextCenter"></td>		
+										</tr>
+										
+										
+										
+										<tr>
+											<td class="promptText">Loại CT</td>
+											<td class="promptText" width="115"><select name="loai_ChungTu" onkeydown="if(event.keyCode==13) event.keyCode=12;" class="selectBox"><option value="" selected="selected">[Tất cả]</option>
+												<option value="00">Chứng từ thường</option>
+												<option value="1">Chứng từ hoàn</option>
+												<option value="0">Chứng từ lập từ BLT</option>
+												<option value="01">Chứng từ thu qua POS</option>
+												<!-- //quangh 01-07-2021
+												//search: quangh01072021
+												//them gia tri Loai chung tu thu tien mat
+												//{ -->
+												<option value="TM">CT thu tiền mặt tại NH</option>
+												<!-- //} --></select></td>
+											<td colspan="2" width="100%" style="margin-bottom: 10px;">&nbsp;</td>
+										</tr>
+										
+										<tr style="padding-top: 3px;">
+											<td class="promptText">T.Thái gửi CQT</td>
+											<td class="promptText" width="115">
+												
+												<select name="trang_thai_hq" onkeydown="if(event.keyCode==13) event.keyCode=9;" style="width: 115" class="selectBox"><option value="" selected="selected">[Tất cả]</option>														
+														<option value="00">Chờ phản hồi</option>
+														<option value="01">Thành công</option>
+														<option value="02">Lỗi</option></select>
+											</td>
+											<td colspan="2">&nbsp;</td>
+										</tr>
+									</table>
+									</td>
+								</tr>
+
+							</table>
+
+							</td>
+						</tr>
+
+						<tr>
+							<td height="22" class="promptText">
+							&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Nhập
+							điều kiện tra cứu thông tin chi tiết</b></td>
+							<td>&nbsp;</td>
+						</tr>
+						<tr>
+							<td width="50%" valign="top">
+							<table width="100%" border="1" align="left" cellpadding="1"
+								cellspacing="1" bordercolor="#96CDFA"
+								style="border-collapse: collapse">
+								<tr>
+									<td width="30%" valign="top">
+									<table width="100%" border="0" align="left" cellpadding="0"
+										cellspacing="0" bordercolor="#96CDFA"
+										style="border-collapse: collapse">
+										<tr style="border: none;">
+											<td class="promptText" style="width: 40%;">&nbsp;Chương</td>
+											<td class="promptText"><input type="text" name="ma_Chuong" maxlength="3" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onkeypress="return justNumbers(event);" onblur="checkIsNumber(this,'Mã chương ');" class="fieldTextCenter"></td>
+										</tr>
+									</table>
+									</td>
+									<td width="30%" valign="top">
+									<table width="100%" border="0" align="left" cellpadding="0"
+										cellspacing="0" bordercolor="#96CDFA"
+										style="border-collapse: collapse">
+										<tr>
+											<td class="promptText" style="width: 40%;">NDKT</td>
+											<td class="promptText"><input type="text" name="ma_Ndkt" maxlength="4" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onkeypress="return justNumbers(event);" onblur="checkIsNumber(this,'Mã nội dung kinh tế ');" class="fieldTextCenter"></td>
+										</tr>
+									</table>
+									</td>
+									<td width="40%" valign="top">
+									<table width="100%" border="0" align="left" cellpadding="0"
+										cellspacing="0" bordercolor="#96CDFA"
+										style="border-collapse: collapse">
+										<tr>
+											<td class="promptText" style="width: 40%;">Mã ĐBHC</td>
+											<td class="promptText"><input type="text" name="ma_Dbhc" maxlength="5" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onkeypress="textToUpper();" class="fieldTextCenter"></td>
+										</tr>
+									</table>
+									</td>
+								</tr>
+							</table>
+							</td>
+							<td width="50%" valign="top">
+							<table width="99.5%" border="1" align="left" cellpadding="1"
+								cellspacing="1" bordercolor="#96CDFA"
+								style="border-collapse: collapse">
+								<tr>
+									<td width="50%" valign="top">
+									<table width="100%" border="0" align="left" cellpadding="0"
+										cellspacing="0" bordercolor="#96CDFA"
+										style="border-collapse: collapse">
+										<tr>
+											<td class="promptText" width="56">Mã TLPC</td>
+											<td class="promptText" style="width: 98"><input type="text" name="ma_Tlpc" maxlength="5" value="" onkeydown="if(event.keyCode==13) event.keyCode=9;" onkeypress="return justNumbers(event);" onblur="checkIsNumber(this,'Mã tỷ lệ phân chia ');" class="fieldTextCenter"></td>
+										</tr>
+									</table>
+									</td>
+									<td width="50%" valign="top">&nbsp;</td>
+								</tr>
+							</table>
+							</td>
+						</tr>
+						<tr>
+							<td>&nbsp;</td>
+							<td>&nbsp;</td>
+
+						</tr>
+						<tr bgcolor="#c6d6ff">
+							<td>
+							<div align="right">&nbsp;
+							<button class="ButtonCommon" accesskey="t" onclick="traCuuCtu('dthuMa')">
+							<span class="sortKey">T</span>ra cứu</button>
+							</div>
+							</td>
+							<td>
+							<table>
+								<tr>
+									<td>
+									<div align="left">&nbsp;
+									<button class="ButtonCommon" accesskey="o" onclick="sbExit()">
+									Th<span
+										class="sortKey">o</span>át</button>
+									</div>
+									</td>
+									
+								</tr>
+							</table>
+							</td>
+						</tr>
+					</table>
+					</div>
+					<!-- Tab thu 2 - Ket qua tra cuu -->
+				 	<div id="kqTab" style="position: absolute; overflow: auto; visibility: hidden">
+					
+
+					<table width="100%" border="0" align="center" 
+						cellpadding="0" cellspacing="0" style="border-collapse: collapse" >
+						<tr>
+							<td valign="top" width="100%">
+							<div style="width: 100%; height: 480; overflow-y: hidden; overflow-x: hidden " >
+							<table width="100%" border="1" align="center" cellpadding="0"
+								cellspacing="0" 
+								style="border-collapse: collapse" >
+
+								<tr>
+									<td valign="top">
+
+									<div align="center"
+										style="overflow-x: auto; overflow-y: scroll; width: 710px; height: 430" >
+									<table width="200%" border="1" align="center" cellpadding="1"
+										cellspacing="1" style="border-collapse: collapse;" 
+										bordercolor="#E1E1E1" class="navigateable">
+										
+										
+											<thead>
+												<tr>
+													<!-- <td width="20" class="trDanhSachHeaderCenter"><b>Xem</b></td> -->
+													<td width="15" class="trDanhSachHeaderCenter"><b>Chọn</b></td>
+													<td width="70" class="trDanhSachHeaderCenter"><b>CT gốc</b></td>
+													<td class="trDanhSachHeaderCenter" width="100"><b>Số CT</b></td>
+													<td class="trDanhSachHeaderCenter" width="60"><b>Ngày CT</b></td>
+													<td class="trDanhSachHeaderCenter" width="90"><b>Thời gian ký</b></td> 
+													<td class="trDanhSachHeaderCenter" width="60"><b>Ngày HT</b></td>
+													<td class="trDanhSachHeaderCenter" width="90"><B>Mã NV/SBT</b></td>
+													
+													<td class="trDanhSachHeaderCenter" width="80"><B>NV H.Thiện</b></td>
+													
+													<td class="trDanhSachHeaderCenter" width="80"><B>Mã NNT</b></td>
+													<td class="trDanhSachHeaderCenter" width="30"><B>TK nợ</b></td>
+													<td class="trDanhSachHeaderCenter" width="30"><B>TK có</b></td>
+													<td class="trDanhSachHeaderCenter" width="30"><B>Mã ĐBHC</b></td>
+													<td class="trDanhSachHeaderCenter" width="100"><B>CQ Thu/QĐ hoàn</b></td>
+													<td class="trDanhSachHeaderCenter" width="110"><B>Trạng thái</b></td>
+													
+													<td class="trDanhSachHeaderCenter" width="20"><B>Mã NT</b></td>
+													<td class="trDanhSachHeaderCenter" width="100"><B>Tiền NT</b></td>
+													
+													<td class="trDanhSachHeaderCenter" width="100"><B>Tiền VNĐ</b></td>
+
+													<!-- <td class="trDanhSachHeaderCenter" width="30"><B>Cơ quan QDH</b></td> -->
+													<!-- <td class="trDanhSachHeaderCenter" width="100"><B>Số QDH</b></td>
+													<td class="trDanhSachHeaderCenter" width="60"><B>Ngày QDH</b></td>
+													<td class="trDanhSachHeaderCenter" width="100"><B>Số LH</b></td>
+													<td class="trDanhSachHeaderCenter" width="60"><B>Ngày LH</b></td> -->
+
+													<td width="15" class="trDanhSachHeaderCenter"><b>Xem BLT</b></td>
+													
+												</tr>
+											</thead>
+											<tbody>
+												
+													
+														
+														
+														
+														<tr id="selectedRow" style="cursor: pointer;"
+															
+															
+																ondblclick="javascript:newWindow800900('/viewDetailCtuBKe.do?shkb=0511&ngay_kb=20251209&ma_nv=SYSUSERICB&so_bt=8&ma_dthu=24&currentPage=1&loai_dl=1&view=NH&__action=viewBangKeDetail','window3') "
+															>
+														<td class="promptText">
+																<div align="center">
+																	<input type="radio" name="message_dialog" onclick="checkChon('20251209','SYSUSERICB/00008','24','0511','2520118TSA/0029956','5 250')">
+																</div>
+															</td>
+														<td class="promptText">
+														
+																<div align="center">
+																	
+																</div>
+															</td>
+															<td class="promptText">
+																<div align="left">
+																	2520118TSA/0029956
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">09/12/2025</div>
+															</td>
+															<td class="promptText">
+																<div align="center">09/12/2025 08:24:07</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">
+																	
+																	09/12/2025
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">SYSUSERICB/00008</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"></div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">1102099279</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"><a href="#" ></a>1154</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">7111</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">27991</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">1142353</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">
+																	
+																	
+																	
+																	
+																	
+																	Chứng từ nhận lỗi
+																	
+																</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="center">VND</div>
+															</td>
+															<td class="promptText">
+																<div align="right">5 250</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="right">5 250</div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<!-- <td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td> -->
+
+															<td class="promptText">
+																<div align="center">
+
+																	
+
+																	
+																</div>	
+															</td>	
+															
+															
+														</tr>
+														
+													
+														
+														
+														
+														<tr id="selectedRow" style="cursor: pointer;"
+															
+															
+																ondblclick="javascript:newWindow800900('/viewDetailCtuBKe.do?shkb=0511&ngay_kb=20251209&ma_nv=SYSUSERICB&so_bt=15&ma_dthu=24&currentPage=1&loai_dl=1&view=NH&__action=viewBangKeDetail','window3') "
+															>
+														<td class="promptText">
+																<div align="center">
+																	<input type="radio" name="message_dialog" onclick="checkChon('20251209','SYSUSERICB/00015','24','0511','2520118TSA/0029963','2 764 795')">
+																</div>
+															</td>
+														<td class="promptText">
+														
+																<div align="center">
+																	
+																</div>
+															</td>
+															<td class="promptText">
+																<div align="left">
+																	2520118TSA/0029963
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">09/12/2025</div>
+															</td>
+															<td class="promptText">
+																<div align="center">09/12/2025 09:11:44</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">
+																	
+																	09/12/2025
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">SYSUSERICB/00015</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"></div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">080065007212</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"><a href="#" ></a>1154</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">7111</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">27694</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">1142343</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">
+																	
+																	
+																	
+																	
+																	
+																	Chứng từ nhận lỗi
+																	
+																</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="center">VND</div>
+															</td>
+															<td class="promptText">
+																<div align="right">2 764 795</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="right">2 764 795</div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<!-- <td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td> -->
+
+															<td class="promptText">
+																<div align="center">
+
+																	
+
+																	
+																</div>	
+															</td>	
+															
+															
+														</tr>
+														
+													
+														
+														
+														
+														<tr id="selectedRow" style="cursor: pointer;"
+															
+															
+																ondblclick="javascript:newWindow800900('/viewDetailCtuBKe.do?shkb=0511&ngay_kb=20251209&ma_nv=SYSUSERICB&so_bt=23&ma_dthu=24&currentPage=1&loai_dl=1&view=NH&__action=viewBangKeDetail','window3') "
+															>
+														<td class="promptText">
+																<div align="center">
+																	<input type="radio" name="message_dialog" onclick="checkChon('20251209','SYSUSERICB/00023','24','0511','2520118TSA/0029971','30 196 731')">
+																</div>
+															</td>
+														<td class="promptText">
+														
+																<div align="center">
+																	
+																</div>
+															</td>
+															<td class="promptText">
+																<div align="left">
+																	2520118TSA/0029971
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">09/12/2025</div>
+															</td>
+															<td class="promptText">
+																<div align="center">09/12/2025 09:40:57</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">
+																	
+																	09/12/2025
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">SYSUSERICB/00023</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"></div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">1101999238</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"><a href="#" ></a>1154</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">7111</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">80TTT</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">1054347</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">
+																	
+																	
+																	
+																	
+																	
+																	Chứng từ nhận lỗi
+																	
+																</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="center">VND</div>
+															</td>
+															<td class="promptText">
+																<div align="right">30 196 731</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="right">30 196 731</div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<!-- <td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td> -->
+
+															<td class="promptText">
+																<div align="center">
+
+																	
+
+																	
+																</div>	
+															</td>	
+															
+															
+														</tr>
+														
+													
+														
+														
+														
+														<tr id="selectedRow" style="cursor: pointer;"
+															
+															
+																ondblclick="javascript:newWindow800900('/viewDetailCtuBKe.do?shkb=0511&ngay_kb=20251209&ma_nv=SYSUSERICB&so_bt=29&ma_dthu=24&currentPage=1&loai_dl=1&view=NH&__action=viewBangKeDetail','window3') "
+															>
+														<td class="promptText">
+																<div align="center">
+																	<input type="radio" name="message_dialog" onclick="checkChon('20251209','SYSUSERICB/00029','24','0511','2520118TSA/0029977','641 844 697')">
+																</div>
+															</td>
+														<td class="promptText">
+														
+																<div align="center">
+																	
+																</div>
+															</td>
+															<td class="promptText">
+																<div align="left">
+																	2520118TSA/0029977
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">09/12/2025</div>
+															</td>
+															<td class="promptText">
+																<div align="center">09/12/2025 09:54:04</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">
+																	
+																	09/12/2025
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">SYSUSERICB/00029</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"></div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">8443660666</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"><a href="#" ></a>1154</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">7111</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">80TTT</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">1054232</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">
+																	
+																	
+																	
+																	
+																	
+																	Chứng từ nhận lỗi
+																	
+																</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="center">VND</div>
+															</td>
+															<td class="promptText">
+																<div align="right">641 844 697</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="right">641 844 697</div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<!-- <td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td> -->
+
+															<td class="promptText">
+																<div align="center">
+
+																	
+
+																	
+																</div>	
+															</td>	
+															
+															
+														</tr>
+														
+													
+														
+														
+														
+														<tr id="selectedRow" style="cursor: pointer;"
+															
+															
+																ondblclick="javascript:newWindow800900('/viewDetailCtuBKe.do?shkb=0511&ngay_kb=20251209&ma_nv=SYSUSERICB&so_bt=30&ma_dthu=24&currentPage=1&loai_dl=1&view=NH&__action=viewBangKeDetail','window3') "
+															>
+														<td class="promptText">
+																<div align="center">
+																	<input type="radio" name="message_dialog" onclick="checkChon('20251209','SYSUSERICB/00030','24','0511','2520118TSA/0029978','163 822 695')">
+																</div>
+															</td>
+														<td class="promptText">
+														
+																<div align="center">
+																	
+																</div>
+															</td>
+															<td class="promptText">
+																<div align="left">
+																	2520118TSA/0029978
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">09/12/2025</div>
+															</td>
+															<td class="promptText">
+																<div align="center">09/12/2025 09:57:18</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">
+																	
+																	09/12/2025
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">SYSUSERICB/00030</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"></div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">8443660666</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"><a href="#" ></a>1154</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">7111</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">80TTT</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">1054232</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">
+																	
+																	
+																	
+																	
+																	
+																	Chứng từ nhận lỗi
+																	
+																</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="center">VND</div>
+															</td>
+															<td class="promptText">
+																<div align="right">163 822 695</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="right">163 822 695</div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<!-- <td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td> -->
+
+															<td class="promptText">
+																<div align="center">
+
+																	
+
+																	
+																</div>	
+															</td>	
+															
+															
+														</tr>
+														
+													
+														
+														
+														
+														<tr id="selectedRow" style="cursor: pointer;"
+															
+															
+																ondblclick="javascript:newWindow800900('/viewDetailCtuBKe.do?shkb=0511&ngay_kb=20251209&ma_nv=SYSUSERICB&so_bt=31&ma_dthu=24&currentPage=1&loai_dl=1&view=NH&__action=viewBangKeDetail','window3') "
+															>
+														<td class="promptText">
+																<div align="center">
+																	<input type="radio" name="message_dialog" onclick="checkChon('20251209','SYSUSERICB/00031','24','0511','2520118TSA/0029979','149 734 425')">
+																</div>
+															</td>
+														<td class="promptText">
+														
+																<div align="center">
+																	
+																</div>
+															</td>
+															<td class="promptText">
+																<div align="left">
+																	2520118TSA/0029979
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">09/12/2025</div>
+															</td>
+															<td class="promptText">
+																<div align="center">09/12/2025 09:58:02</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">
+																	
+																	09/12/2025
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">SYSUSERICB/00031</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"></div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">8443660666</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"><a href="#" ></a>1154</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">7111</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">80TTT</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">1054232</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">
+																	
+																	
+																	
+																	
+																	
+																	Chứng từ nhận lỗi
+																	
+																</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="center">VND</div>
+															</td>
+															<td class="promptText">
+																<div align="right">149 734 425</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="right">149 734 425</div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<!-- <td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td> -->
+
+															<td class="promptText">
+																<div align="center">
+
+																	
+
+																	
+																</div>	
+															</td>	
+															
+															
+														</tr>
+														
+													
+														
+														
+														
+														<tr id="selectedRow" style="cursor: pointer;"
+															
+															
+																ondblclick="javascript:newWindow800900('/viewDetailCtuBKe.do?shkb=0511&ngay_kb=20251209&ma_nv=SYSUSERICB&so_bt=32&ma_dthu=24&currentPage=1&loai_dl=1&view=NH&__action=viewBangKeDetail','window3') "
+															>
+														<td class="promptText">
+																<div align="center">
+																	<input type="radio" name="message_dialog" onclick="checkChon('20251209','SYSUSERICB/00032','24','0511','2520118TSA/0029980','147 635 506')">
+																</div>
+															</td>
+														<td class="promptText">
+														
+																<div align="center">
+																	
+																</div>
+															</td>
+															<td class="promptText">
+																<div align="left">
+																	2520118TSA/0029980
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">09/12/2025</div>
+															</td>
+															<td class="promptText">
+																<div align="center">09/12/2025 09:58:41</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">
+																	
+																	09/12/2025
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">SYSUSERICB/00032</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"></div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">8443660666</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"><a href="#" ></a>1154</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">7111</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">80TTT</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">1054232</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">
+																	
+																	
+																	
+																	
+																	
+																	Chứng từ nhận lỗi
+																	
+																</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="center">VND</div>
+															</td>
+															<td class="promptText">
+																<div align="right">147 635 506</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="right">147 635 506</div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<!-- <td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td> -->
+
+															<td class="promptText">
+																<div align="center">
+
+																	
+
+																	
+																</div>	
+															</td>	
+															
+															
+														</tr>
+														
+													
+														
+														
+														
+														<tr id="selectedRow" style="cursor: pointer;"
+															
+															
+																ondblclick="javascript:newWindow800900('/viewDetailCtuBKe.do?shkb=0511&ngay_kb=20251209&ma_nv=SYSUSERICB&so_bt=33&ma_dthu=24&currentPage=1&loai_dl=1&view=NH&__action=viewBangKeDetail','window3') "
+															>
+														<td class="promptText">
+																<div align="center">
+																	<input type="radio" name="message_dialog" onclick="checkChon('20251209','SYSUSERICB/00033','24','0511','2520118TSA/0029981','134 971 422')">
+																</div>
+															</td>
+														<td class="promptText">
+														
+																<div align="center">
+																	
+																</div>
+															</td>
+															<td class="promptText">
+																<div align="left">
+																	2520118TSA/0029981
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">09/12/2025</div>
+															</td>
+															<td class="promptText">
+																<div align="center">09/12/2025 10:02:30</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">
+																	
+																	09/12/2025
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">SYSUSERICB/00033</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"></div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">8443660666</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"><a href="#" ></a>1154</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">7111</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">80TTT</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">1054232</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">
+																	
+																	
+																	
+																	
+																	
+																	Chứng từ nhận lỗi
+																	
+																</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="center">VND</div>
+															</td>
+															<td class="promptText">
+																<div align="right">134 971 422</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="right">134 971 422</div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<!-- <td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td> -->
+
+															<td class="promptText">
+																<div align="center">
+
+																	
+
+																	
+																</div>	
+															</td>	
+															
+															
+														</tr>
+														
+													
+														
+														
+														
+														<tr id="selectedRow" style="cursor: pointer;"
+															
+															
+																ondblclick="javascript:newWindow800900('/viewDetailCtuBKe.do?shkb=0511&ngay_kb=20251209&ma_nv=SYSUSERICB&so_bt=34&ma_dthu=24&currentPage=1&loai_dl=1&view=NH&__action=viewBangKeDetail','window3') "
+															>
+														<td class="promptText">
+																<div align="center">
+																	<input type="radio" name="message_dialog" onclick="checkChon('20251209','SYSUSERICB/00034','24','0511','2520118TSA/0029982','134 824 048')">
+																</div>
+															</td>
+														<td class="promptText">
+														
+																<div align="center">
+																	
+																</div>
+															</td>
+															<td class="promptText">
+																<div align="left">
+																	2520118TSA/0029982
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">09/12/2025</div>
+															</td>
+															<td class="promptText">
+																<div align="center">09/12/2025 10:03:20</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">
+																	
+																	09/12/2025
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">SYSUSERICB/00034</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"></div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">8443660666</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"><a href="#" ></a>1154</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">7111</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">80TTT</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">1054232</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">
+																	
+																	
+																	
+																	
+																	
+																	Chứng từ nhận lỗi
+																	
+																</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="center">VND</div>
+															</td>
+															<td class="promptText">
+																<div align="right">134 824 048</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="right">134 824 048</div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<!-- <td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td> -->
+
+															<td class="promptText">
+																<div align="center">
+
+																	
+
+																	
+																</div>	
+															</td>	
+															
+															
+														</tr>
+														
+													
+														
+														
+														
+														<tr id="selectedRow" style="cursor: pointer;"
+															
+															
+																ondblclick="javascript:newWindow800900('/viewDetailCtuBKe.do?shkb=0511&ngay_kb=20251209&ma_nv=SYSUSERICB&so_bt=35&ma_dthu=24&currentPage=1&loai_dl=1&view=NH&__action=viewBangKeDetail','window3') "
+															>
+														<td class="promptText">
+																<div align="center">
+																	<input type="radio" name="message_dialog" onclick="checkChon('20251209','SYSUSERICB/00035','24','0511','2520118TSA/0029983','109 517 469')">
+																</div>
+															</td>
+														<td class="promptText">
+														
+																<div align="center">
+																	
+																</div>
+															</td>
+															<td class="promptText">
+																<div align="left">
+																	2520118TSA/0029983
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">09/12/2025</div>
+															</td>
+															<td class="promptText">
+																<div align="center">09/12/2025 10:04:03</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">
+																	
+																	09/12/2025
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">SYSUSERICB/00035</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"></div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">8443660666</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"><a href="#" ></a>1154</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">7111</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">80TTT</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">1054232</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">
+																	
+																	
+																	
+																	
+																	
+																	Chứng từ nhận lỗi
+																	
+																</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="center">VND</div>
+															</td>
+															<td class="promptText">
+																<div align="right">109 517 469</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="right">109 517 469</div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<!-- <td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td> -->
+
+															<td class="promptText">
+																<div align="center">
+
+																	
+
+																	
+																</div>	
+															</td>	
+															
+															
+														</tr>
+														
+													
+														
+														
+														
+														<tr id="selectedRow" style="cursor: pointer;"
+															
+															
+																ondblclick="javascript:newWindow800900('/viewDetailCtuBKe.do?shkb=0511&ngay_kb=20251209&ma_nv=SYSUSERICB&so_bt=48&ma_dthu=24&currentPage=1&loai_dl=1&view=NH&__action=viewBangKeDetail','window3') "
+															>
+														<td class="promptText">
+																<div align="center">
+																	<input type="radio" name="message_dialog" onclick="checkChon('20251209','SYSUSERICB/00048','24','0511','2520118TSA/0029996','2 288 900')">
+																</div>
+															</td>
+														<td class="promptText">
+														
+																<div align="center">
+																	
+																</div>
+															</td>
+															<td class="promptText">
+																<div align="left">
+																	2520118TSA/0029996
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">09/12/2025</div>
+															</td>
+															<td class="promptText">
+																<div align="center">09/12/2025 11:08:47</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">
+																	
+																	09/12/2025
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">SYSUSERICB/00048</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"></div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">1101057501</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"><a href="#" ></a>1154</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">7111</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">27712</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">1142344</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">
+																	
+																	
+																	
+																	
+																	
+																	Chứng từ nhận lỗi
+																	
+																</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="center">VND</div>
+															</td>
+															<td class="promptText">
+																<div align="right">2 288 900</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="right">2 288 900</div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<!-- <td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td> -->
+
+															<td class="promptText">
+																<div align="center">
+
+																	
+
+																	
+																</div>	
+															</td>	
+															
+															
+														</tr>
+														
+													
+														
+														
+														
+														<tr id="selectedRow" style="cursor: pointer;"
+															
+															
+																ondblclick="javascript:newWindow800900('/viewDetailCtuBKe.do?shkb=0511&ngay_kb=20251209&ma_nv=SYSUSERICB&so_bt=50&ma_dthu=24&currentPage=1&loai_dl=1&view=NH&__action=viewBangKeDetail','window3') "
+															>
+														<td class="promptText">
+																<div align="center">
+																	<input type="radio" name="message_dialog" onclick="checkChon('20251209','SYSUSERICB/00050','24','0511','2520118TSA/0029999','1 575 000')">
+																</div>
+															</td>
+														<td class="promptText">
+														
+																<div align="center">
+																	
+																</div>
+															</td>
+															<td class="promptText">
+																<div align="left">
+																	2520118TSA/0029999
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">09/12/2025</div>
+															</td>
+															<td class="promptText">
+																<div align="center">09/12/2025 11:17:52</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">
+																	
+																	09/12/2025
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">SYSUSERICB/00050</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"></div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">8262541473-001</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"><a href="#" ></a>1154</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">7111</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">27694</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">1142343</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">
+																	
+																	
+																	
+																	
+																	
+																	Chứng từ nhận lỗi
+																	
+																</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="center">VND</div>
+															</td>
+															<td class="promptText">
+																<div align="right">1 575 000</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="right">1 575 000</div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<!-- <td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td> -->
+
+															<td class="promptText">
+																<div align="center">
+
+																	
+
+																	
+																</div>	
+															</td>	
+															
+															
+														</tr>
+														
+													
+														
+														
+														
+														<tr id="selectedRow" style="cursor: pointer;"
+															
+															
+																ondblclick="javascript:newWindow800900('/viewDetailCtuBKe.do?shkb=0511&ngay_kb=20251209&ma_nv=SYSUSERICB&so_bt=52&ma_dthu=24&currentPage=1&loai_dl=1&view=NH&__action=viewBangKeDetail','window3') "
+															>
+														<td class="promptText">
+																<div align="center">
+																	<input type="radio" name="message_dialog" onclick="checkChon('20251209','SYSUSERICB/00052','24','0511','2520118TSA/0030000','156 942')">
+																</div>
+															</td>
+														<td class="promptText">
+														
+																<div align="center">
+																	
+																</div>
+															</td>
+															<td class="promptText">
+																<div align="left">
+																	2520118TSA/0030000
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">09/12/2025</div>
+															</td>
+															<td class="promptText">
+																<div align="center">09/12/2025 11:26:29</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">
+																	
+																	09/12/2025
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">SYSUSERICB/00052</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"></div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">1102069161</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"><a href="#" ></a>1154</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">7111</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">80TTT</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">1054346</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">
+																	
+																	
+																	
+																	
+																	
+																	Chứng từ nhận lỗi
+																	
+																</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="center">VND</div>
+															</td>
+															<td class="promptText">
+																<div align="right">156 942</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="right">156 942</div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<!-- <td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td> -->
+
+															<td class="promptText">
+																<div align="center">
+
+																	
+
+																	
+																</div>	
+															</td>	
+															
+															
+														</tr>
+														
+													
+														
+														
+														
+														<tr id="selectedRow" style="cursor: pointer;"
+															
+															
+																ondblclick="javascript:newWindow800900('/viewDetailCtuBKe.do?shkb=0511&ngay_kb=20251209&ma_nv=SYSUSERMSB&so_bt=4&ma_dthu=30&currentPage=1&loai_dl=1&view=NH&__action=viewBangKeDetail','window3') "
+															>
+														<td class="promptText">
+																<div align="center">
+																	<input type="radio" name="message_dialog" onclick="checkChon('20251209','SYSUSERMSB/00004','30','0511','2530218TSA/0179370','665 000')">
+																</div>
+															</td>
+														<td class="promptText">
+														
+																<div align="center">
+																	
+																</div>
+															</td>
+															<td class="promptText">
+																<div align="left">
+																	2530218TSA/0179370
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">09/12/2025</div>
+															</td>
+															<td class="promptText">
+																<div align="center">09/12/2025 08:41:50</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">
+																	
+																	09/12/2025
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">SYSUSERMSB/00004</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"></div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">080183001612</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"><a href="#" ></a>1159</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">7111</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">80TTT</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">1142346</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">
+																	
+																	
+																	
+																	
+																	
+																	Chứng từ nhận lỗi
+																	
+																</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="center">VND</div>
+															</td>
+															<td class="promptText">
+																<div align="right">665 000</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="right">665 000</div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<!-- <td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td> -->
+
+															<td class="promptText">
+																<div align="center">
+
+																	
+
+																	
+																</div>	
+															</td>	
+															
+															
+														</tr>
+														
+													
+														
+														
+														
+														<tr id="selectedRow" style="cursor: pointer;"
+															
+															
+																ondblclick="javascript:newWindow800900('/viewDetailCtuBKe.do?shkb=0511&ngay_kb=20251209&ma_nv=SYSUSERVPB&so_bt=2&ma_dthu=28&currentPage=1&loai_dl=1&view=NH&__action=viewBangKeDetail','window3') "
+															>
+														<td class="promptText">
+																<div align="center">
+																	<input type="radio" name="message_dialog" onclick="checkChon('20251209','SYSUSERVPB/00002','28','0511','2530918TSA/3910628','8 000 000')">
+																</div>
+															</td>
+														<td class="promptText">
+														
+																<div align="center">
+																	
+																</div>
+															</td>
+															<td class="promptText">
+																<div align="left">
+																	2530918TSA/3910628
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">09/12/2025</div>
+															</td>
+															<td class="promptText">
+																<div align="center">09/12/2025 08:17:35</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">
+																	
+																	09/12/2025
+																</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">SYSUSERVPB/00002</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"></div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">0106680443</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center"><a href="#" ></a>1159</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">7111</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">01TTT</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="center">0000000</div>
+															</td>
+															
+															<td class="promptText">
+																<div align="left">
+																	
+																	
+																	
+																	
+																	
+																	Chứng từ nhận lỗi
+																	
+																</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="center">VND</div>
+															</td>
+															<td class="promptText">
+																<div align="right">8 000 000</div>
+															</td>
+														
+															<td class="promptText">
+																<div align="right">8 000 000</div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<!-- <td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td>
+
+															<td class="promptText">
+																<div align="right"></div>
+															</td> -->
+
+															<td class="promptText">
+																<div align="center">
+
+																	
+
+																	
+																		<a onclick="javascript:newWindow800900('/viewDetailBienLaiThuAction.do?kyhieu_ct_goc=2530918TSA&so_ct_goc=3910628&ma_nh=80309001','window3')" >
+																		<img src="/images/view.png" border="0" title="Xem biên lai thu"/></a>
+																	
+																</div>	
+															</td>	
+															
+															
+														</tr>
+														
+													
+												
+											</tbody>
+										
+									</table>
+									<table width="190%" border="0" align="center" cellpadding="1"
+										cellspacing="1" bordercolor="#96CDFA">
+										<tr>
+											<td align="left" width="80"><STRONG><b>Tổng
+											số CT:</b></STRONG></td>
+											<td width="100" align="left"><STRONG><b>18</b></STRONG></td>
+											<td width="400">&nbsp;</td>
+											
+											<td align="right" width="80"><STRONG><b><!--Tổng tiền NT:</b>--></STRONG></td>
+											<td width="150" align="left"><STRONG><b><!--1576002880</b>--></STRONG></td>
+											
+											<td align="right" width="100"><STRONG><b>Tổng tiền VND:</b></STRONG></td>
+											<td align="left" width="250" colspan="2">
+											<b> <input type="text" name="tongTien" value="1576002880" readonly="readonly" style="width:100%; height:20; font-weight: bold; text-align: center;" class="fieldTextCode" id="tongTienchungtu">
+											     <!-- <fmt:formatNumber type="number" pattern="###.###" value="1576002880" /> -->
+											</b></td>
+										</tr>
+									</table>
+									</div>
+									<table width="100%" border="0" cellpadding="0" cellspacing="0"
+										style="border-collapse: collapse">
+										<tfoot>
+											<tr>
+												<td>
+												<table width="100%" border="0">
+													<thead>
+														<tr align="center">
+															<td align="left">&nbsp;<b>
+															Tổng số trang : 2 </b></td>
+															
+																<td align="right"><!--TRANG DAU && TRANG TRUOC-->  <!--Current Page--> <input type="text" name="currentPage" value="1" onkeydown="clickButton(event, 'id_currentPage', currentPage);" onkeypress="return numberBlockKey();" onblur="getCurrentPage1(currentPage);" class="PageNumber" id="id_currentPage"> <!--TRANG SAU && TRANG CUOI-->
+																 
+																	<a onClick="nextPage();" href="#"
+																		style="text-decoration: none"> [>>] </a>
+																	<a onClick="lastPage();" href="#"
+																		style="text-decoration: none"> Trang cuối </a>
+																
+															
+														</tr>
+													</thead>
+												</table>
+												</td>
+											</tr>
+
+										</tfoot>
+									</table>
+									</td>
+								</tr>
+							</table>
+							</div>
+							</td>
+							<!-- Phan nay thu nghiem -->
+						</tr>
+
+					</table>
+					<table width="100%" cellpadding="0" cellspacing="0" border="0">
+						<tr align="center" bgcolor="#c6d6ff">
+							<td align="center" nowrap="nowrap">
+							<div align="right">&nbsp;
+							<button class="ButtonCommon" accesskey="i" onclick="inbangke()">
+								<span class="sortKey">I</span>n bảng kê </button>
+							</div>
+			
+							</td>
+							
+							
+							
+							
+							<td>
+							<div align="left">&nbsp;
+							<button class="ButtonCommon" accesskey="o" onclick="sbExit()">Th<span class="sortKey">o</span>át</button>
+							</div>
+							</td>
+						</tr>
+					</table>
+					</div>
+					</td>
+				</tr>
+				<input type="hidden" name="__action" value="search">			
+				<input type="hidden" name="ma_Dthu" value="">
+				<input type="hidden" name="pageStatus" value="">
+				<input type="hidden" name="totalPages" value="2">
+				<input type="hidden" name="vNien_do" value="">
+				
+				
+				<input type="hidden" name="ngay_bl" value="">
+				<input type="hidden" name="kyhieu_bl" value="">
+				<input type="hidden" name="ghi_Chu" value="">
+				<input type="hidden" name="check_user" value="">
+				<input type="hidden" name="so_CT" value="">
+				<input type="hidden" name="so_tien_ct" value="">
+				
+				
+
+			</form>
+<script type="text/javascript" language="JavaScript">
+  <!--
+  var focusControl = document.forms["TcsDKTraCuuChungTuForm"].elements["tk_no"];
+
+  if (focusControl.type != "hidden") {
+     focusControl.focus();
+  }
+  // -->
+</script>
+
+		</table>
+		</td>
+	</tr>
+</table>
+
+
+<script type="text/javascript">
+
+  function GanCtu() {
+	  
+	  var check = document.forms[0].kyhieu_bl.value;
+	  if(check == null || check =='') {
+		  alert("Bạn phải chọn chứng từ gán biên lai") ;
+		  return ;
+	  }
+	  document.forms[0].__action.value="GanBL";
+	     document.forms[0].submit();
+  }
+  
+  function checkChon(ngay_htoan,manv_sobt,ma_Dthu,shkb,so_CT,So_tien) {
+	 document.forms[0].ngay_bl.value=ngay_htoan;
+	  document.forms[0].kyhieu_bl.value=manv_sobt;
+	  document.forms[0].check_user.value=ma_Dthu;
+	  document.forms[0].ghi_Chu.value=shkb;   
+	  document.forms[0].so_CT.value=so_CT;  
+	  document.forms[0].so_tien_ct.value=So_tien; 
+	
+	  
+  }
+
+  //Init tab
+  document.getElementById("tdTong").height.value = "410";
+  tdk_ChungTu = new Tab("tdk_ChungTu", "<div align=center>Điều kiện tra cứu</div>",dkTab_ChungTu,ctrlDkTab_ChungTu,dkTab_ChungTu.style.height,dkTab_ChungTu.style.width);
+  tkq = new Tab("tkq", "<div align=center>Kết quả tra cứu</div>",kqTab,ctrlKqTab,kqTab.style.height,kqTab.style.width);
+  hiddenLayer(tdk_ChungTu);
+  hiddenLayer(tkq);
+  LoadForm("0511", "1");
+   
+		activeTab = tkq;
+		displayTab(tkq);	    
+   
+	//
+	setMadthuChecked('dthuMa','01,02,03,10,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,68,86,98,99');
+	setValueCheckAll('dthuMa','dthuAll');
+
+function checkIsNumber1(field,name){
+    var field_value=field.value;
+    if (field_value.substring(0,1)=='-'){
+    	var field_value1 =field_value.split('-')[1];
+    	if (field_value1.length > 0 && !IsNumeric(trim(field_value1))){
+            alert("Bạn phải nhập "+ ((name=='undefined'||name==null)?'':name)+ " kiểu số");
+            field.focus();
+        }else if(field_value1.length==0){
+        	 alert("Bạn phải nhập "+ ((name=='undefined'||name==null)?'':name)+ " kiểu số");
+             field.focus();
+        }
+    	if(field_value=='-'){
+        	 alert("Bạn phải nhập "+ ((name=='undefined'||name==null)?'':name)+ " kiểu số");
+             field.focus();
+        }
+    	
+    }else{
+    	if (field_value.length > 0 && !IsNumeric(trim(field_value))){
+            alert("Bạn phải nhập "+ ((name=='undefined'||name==null)?'':name)+ " kiểu số");
+            field.focus();
+        }
+    }    
+}
+function formatSoctu(objectName){
+	var soct= objectName.value;
+	if(IsNumeric(trim(soct))){
+		var n = soct.length;
+		if(n==6){
+			soct = '0' + soct;
+		}else if(n==5){
+			soct = '00' + soct;
+		}else if(n==4){
+			soct = '000' + soct;
+		}else if(n==3){
+			soct = '0000' + soct;
+		}else if(n==2){
+			soct = '00000' + soct;
+		}else if(n==1){
+			soct = '000000' + soct;
+		}else soctu ='';
+		objectName.value = soct;
+	}
+}
+</script>
+
+</body>
+</html>
+
+        </td>
+        <td background="/images/B5.jpg">&nbsp;</td>
+      </tr>
+      <tr>
+        <td><img src="/images/B6.jpg" width="35" height="16"></td>
+        <td background="/images/B77.jpg"><div align="right"><img src="/images/B7.jpg" width="663" height="16"></div></td>
+        <td><img src="/images/b8.jpg" width="12" height="16"></td>
+      </tr>
+    </table>
+    <br></td>
+  </tr>
+</table>
+
+<table width="770" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td height="41" background="/images/footer.jpg">
+    <table width="98%" border="0" align="center" cellpadding="0" cellspacing="0">
+      <tr>
+        <td align="left" valign="top">
+            Bản quyền thuộc về Kho Bạc Nhà nước Việt Nam <br>
+            Phiên bản 1.1 &nbsp;&nbsp;&nbsp;Building on 24/09/2012
+        </td>        
+        <td align="right">
+            Địa chỉ: 32 Cát Linh, Quận Đống Đa, Hà Nội, Việt Nam <br>
+            Điện thoại:  (04)62764300 Fax: (04)62764367 – (04)62764368
+        </td>
+        <td align="left" valign="top">
+            
+        </td>
+        <td align="right" valign="top">
+            
+        </td>
+      </tr>
+    </table></td>
+  </tr>
+</table>
+</body>
+</html>
+
+      </body>        
+</html>
